@@ -176,8 +176,10 @@ export default {
       try {
         const answer = await askModel(env, model, messages, lng);
         if (answer) return json({ answer }, 200, okOrigin);
+        console.error('model_empty', model, JSON.stringify(answer).slice(0, 200));
       } catch (e) {
         const msg = String((e && e.message) || e);
+        console.error('model_failed', model, msg.slice(0, 500));
         if (/neuron|quota|limit|429|4006/i.test(msg)) return json({ error: 'daily_limit' }, 429, okOrigin);
       }
     }
