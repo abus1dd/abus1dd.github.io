@@ -16,7 +16,7 @@
 
 const DEFAULT_ORIGINS = 'https://abusid.com,https://www.abusid.com,https://abus1dd.github.io';
 const DEFAULT_MODEL = '@cf/qwen/qwen3-30b-a3b-fp8';
-const FALLBACK_MODEL = '@cf/meta/llama-3.1-8b-instruct';
+const FALLBACK_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
 
 const MAX_BODY_BYTES = 8000;
 const MAX_TURNS = 8;          // messages kept from the conversation
