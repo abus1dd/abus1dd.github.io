@@ -14,7 +14,7 @@
  *  - On the free plan, Workers AI stops at its daily allowance instead of charging: that is the daily cap.
  */
 
-const DEFAULT_ORIGINS = 'https://abus1dd.github.io';
+const DEFAULT_ORIGINS = 'https://abusid.com,https://www.abusid.com,https://abus1dd.github.io';
 const DEFAULT_MODEL = '@cf/qwen/qwen3-30b-a3b-fp8';
 const FALLBACK_MODEL = '@cf/meta/llama-3.1-8b-instruct';
 
@@ -27,7 +27,7 @@ const MEM_LIMIT = 8;          // requests per visitor per minute, per Worker ins
 const FACTS = `Facts about Abu Bakar Siddiq (use only these):
 - Junior cybersecurity professional based in Vignola, province of Modena, Italy.
 - Graduated in September 2026 as System Cybersecurity Specialist (Higher Technical Diploma, EQF 5) from ITS Academy Adriano Olivetti (October 2024 – September 2026).
-- Internship at Nabla2, Modena, April–July 2026: contributed to a laboratory management web app (Flask, MariaDB, Docker; 15 tasks covering features and security fixes; a team project, not Abu's own); secured a healthcare web app (CSRF/XSS mitigation, rate limiting on authentication), built an agentic AI resolver for GitLab issues, did incident response on an AI coding agent, ran vulnerability assessments with OpenVAS and built an automatic vulnerability-assessment report generator, migrated Samba/Active Directory domain controllers, helped set up Vaultwarden, and did digital forensics (data recovery and OS restore on a compromised laptop).
+- Internship at Nabla2, Modena, April–July 2026: contributed to a laboratory management web app (Flask, MariaDB, Docker; 15 tasks covering features and security fixes; a team project, not Abu's own); secured a healthcare web app (CSRF/XSS mitigation, rate limiting on authentication), built an agentic AI resolver for GitLab issues on his own, did incident response on an AI coding agent that lost data on a laptop (analysed the agent's logs, found the cause, recovered the data and restored the system), ran vulnerability assessments with OpenVAS and improved the existing automatic vulnerability-assessment report generator, took part with the team in migrating Samba/Active Directory domain controllers, and set up Vaultwarden.
 - Erasmus+ internship at Europroyectos, Málaga, Spain, July–October 2025: built and maintained responsive web pages applying application-security principles, SEO work, daily collaboration in English in a multicultural team.
 - Skills: web application security, vulnerability assessment (OpenVAS), incident response, Kali Linux, DevSecOps; Python, AI agents, machine learning, process automation, software prototyping, HTML/CSS/JavaScript; Linux, Samba/Active Directory, Docker, Git, MySQL, Google Cloud and AWS. Soft skills: teamwork, autonomy, adaptability.
 - Languages: Bengali (native), Italian (C1–B2), English (C1–B2).

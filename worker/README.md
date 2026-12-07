@@ -6,7 +6,7 @@ A small Cloudflare Worker that answers visitors' questions about Abu with Worker
 
 | Risk | Protection |
 |---|---|
-| Other websites using it | Only `ALLOWED_ORIGINS` (https://abus1dd.github.io) get a CORS answer |
+| Other websites using it | Only `ALLOWED_ORIGINS` (https://abusid.com, https://abus1dd.github.io) get a CORS answer |
 | Spamming | 6 questions per minute per visitor (rate-limit binding), plus an 8/minute in-memory limit |
 | Huge requests | Body ≤ 8 KB, last 8 messages, 500 characters each, answers ≤ 220 tokens |
 | Prompt injection | System prompt and facts live only in the Worker; visitor "system" messages are dropped; the prompt refuses to change rules or talk about anything but Abu |

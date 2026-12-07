@@ -10,7 +10,7 @@
 
   // Only these sites may call the assistant from a browser (comma-separated).
   "vars": {
-    "ALLOWED_ORIGINS": "https://abus1dd.github.io",
+    "ALLOWED_ORIGINS": "https://abusid.com,https://www.abusid.com,https://abus1dd.github.io",
     "MODEL": "@cf/qwen/qwen3-30b-a3b-fp8"
   },
 
