@@ -44,4 +44,4 @@ The facts are in `FACTS` at the top of `src/index.js`. After changing them, run 
 ## Settings (`wrangler.jsonc` → `vars`)
 
 - `ALLOWED_ORIGINS`: comma-separated sites allowed to call the Worker.
-- `MODEL`: Workers AI model id. Default `@cf/qwen/qwen3-30b-a3b-fp8`; if it fails, the Worker tries `@cf/meta/llama-3.1-8b-instruct`.
+- `MODEL`: Workers AI model id. Default `@cf/google/gemma-4-26b-a4b-it`; if it fails, the Worker tries `@cf/meta/llama-3.1-8b-instruct-fast`.
